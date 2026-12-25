@@ -10,7 +10,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "oxfmt": "0.72.0",
+    "oxfmt": "0.83.0",
     "typescript": "7.1.2",
     "vitest": "5.1.2",
     "wrangler": "4.175.0"
